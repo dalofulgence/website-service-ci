@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemples - WebCréa CI</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .examples-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        .example-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+        .example-card:hover {
+            transform: translateY(-5px);
+        }
+        .example-preview {
+            height: 200px;
+            background: #f5f5f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: #666;
+        }
+        .example-info {
+            padding: 1.5rem;
+        }
+        .example-info h3 {
+            margin: 0 0 1rem 0;
+            color: #333;
+        }
+        .example-features {
+            list-style: none;
+            padding: 0;
+            margin: 1rem 0;
+        }
+        .example-features li {
+            padding: 0.25rem 0;
+            color: #666;
+        }
+        .example-features li:before {
+            content: "✓ ";
+            color: #4CAF50;
+            font-weight: bold;
+        }
+        .price-tag {
+            background: #4CAF50;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">WebCréa CI</div>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="examples.html">Exemples</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Exemples de Sites Web</h1>
+            <p>Découvrez nos réalisations et trouvez l'inspiration pour votre projet</p>
+        </section>
+
+        <section class="examples">
+            <div class="examples-grid">
+                <div class="example-card">
+                    <div class="example-preview">🏢</div>
+                    <div class="example-info">
+                        <h3>Site Vitrine Entreprise</h3>
+                        <p>Site professionnel pour présenter votre entreprise, vos services et votre équipe.</p>
+                        <ul class="example-features">
+                            <li>Page d'accueil attractive</li>
+                            <li>Présentation des services</li>
+                            <li>Page équipe</li>
+                            <li>Formulaire de contact</li>
+                            <li>Galerie photos</li>
+                        </ul>
+                        <span class="price-tag">À partir de 300 000 FCFA</span>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-preview">🛒</div>
+                    <div class="example-info">
+                        <h3>Boutique E-commerce</h3>
+                        <p>Vendez vos produits en ligne avec un système de paiement sécurisé.</p>
+                        <ul class="example-features">
+                            <li>Catalogue produits</li>
+                            <li>Panier d'achat</li>
+                            <li>Paiement Mobile Money</li>
+                            <li>Gestion des commandes</li>
+                            <li>Espace client</li>
+                        </ul>
+                        <span class="price-tag">À partir de 1 000 000 FCFA</span>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-preview">🍽️</div>
+                    <div class="example-info">
+                        <h3>Site Restaurant</h3>
+                        <p>Présentez votre restaurant, votre menu et permettez les réservations en ligne.</p>
+                        <ul class="example-features">
+                            <li>Menu interactif</li>
+                            <li>Système de réservation</li>
+                            <li>Galerie photos plats</li>
+                            <li>Informations pratiques</li>
+                            <li>Avis clients</li>
+                        </ul>
+                        <span class="price-tag">À partir de 400 000 FCFA</span>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-preview">🏥</div>
+                    <div class="example-info">
+                        <h3>Site Médical</h3>
+                        <p>Site pour cabinet médical avec prise de rendez-vous en ligne.</p>
+                        <ul class="example-features">
+                            <li>Présentation du praticien</li>
+                            <li>Prise de rendez-vous</li>
+                            <li>Informations médicales</li>
+                            <li>Horaires et contact</li>
+                            <li>Espace patient</li>
+                        </ul>
+                        <span class="price-tag">À partir de 500 000 FCFA</span>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-preview">🎓</div>
+                    <div class="example-info">
+                        <h3>Site Éducatif</h3>
+                        <p>Plateforme d'apprentissage en ligne avec cours et exercices.</p>
+                        <ul class="example-features">
+                            <li>Catalogue de cours</li>
+                            <li>Espace étudiant</li>
+                            <li>Suivi des progrès</li>
+                            <li>Forum discussion</li>
+                            <li>Certificats</li>
+                        </ul>
+                        <span class="price-tag">À partir de 800 000 FCFA</span>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-preview">📰</div>
+                    <div class="example-info">
+                        <h3>Site d'Actualités</h3>
+                        <p>Site de presse en ligne avec gestion d'articles et commentaires.</p>
+                        <ul class="example-features">
+                            <li>Publication d'articles</li>
+                            <li>Catégories d'actualités</li>
+                            <li>Système de commentaires</li>
+                            <li>Newsletter</li>
+                            <li>Espace rédacteur</li>
+                        </ul>
+                        <span class="price-tag">À partir de 600 000 FCFA</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section" style="text-align: center; padding: 3rem 0; background: #f8f9fa;">
+            <h2>Prêt à créer votre site web ?</h2>
+            <p>Contactez-nous pour discuter de votre projet et obtenir un devis personnalisé</p>
+            <a href="index.html#contact" class="cta-btn">Demander un Devis</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 WebCréa CI - Création de sites web en Côte d'Ivoire</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
